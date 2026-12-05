@@ -64,6 +64,17 @@ Git · GitHub · GitLab · Electron · AWS (básico) · Metodologías ágiles ·
 
 ## 📂 Proyectos destacados
 
+<!-- Cambiá el valor de repo= (y el enlace) por el nombre real de cada repositorio; tiene que ser público -->
+
+**🚀 Proyectos propios**
+
+[![Stockio](https://denvercoder1-github-readme-stats.vercel.app/api/pin/?username=JPAcosta00&repo=Stockio&bg_color=0e1320&title_color=7cc4ff&text_color=d8e0f0&icon_color=c4a7ff&border_color=26304a)](https://github.com/JPAcosta00/Stockio)
+[![Portfolio](https://denvercoder1-github-readme-stats.vercel.app/api/pin/?username=JPAcosta00&repo=Portfolio&bg_color=0e1320&title_color=7cc4ff&text_color=d8e0f0&icon_color=c4a7ff&border_color=26304a)](https://github.com/JPAcosta00/Portfolio)
+
+**🎓 Proyectos académicos**
+
+[![Gestión Hospital](https://denvercoder1-github-readme-stats.vercel.app/api/pin/?username=JPAcosta00&repo=Gestion-Hospital&bg_color=0e1320&title_color=7cc4ff&text_color=d8e0f0&icon_color=c4a7ff&border_color=26304a)](https://github.com/JPAcosta00/Gestion-Hospital)
+
 | Proyecto | Descripción | Tecnologías |
 |----------|-------------|-------------|
 | **Stockio** | Sistema de gestión comercial para comercios y PyMEs. Funciona 100% offline, con terminal de ventas (POS), inventario, cajas, cuentas de proveedores, reportes en PDF y licenciamiento propio con validación de HWID (HMAC-SHA256). | C# .NET Core · Entity Framework · SQLite · Electron · React · Vite · Tailwind |
