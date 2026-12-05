@@ -67,7 +67,6 @@ Git · GitHub · GitLab · Electron · AWS (básico) · Metodologías ágiles ·
 **🚀 Proyectos propios**
 
 <a href="https://portfolio-v2-one-sigma.vercel.app/"><img src="cards/stockio.svg" width="400" alt="Stockio"></a>
-<a href="https://portfolio-v2-one-sigma.vercel.app/"><img src="cards/portfolio.svg" width="400" alt="Portfolio"></a>
 
 **🎓 Proyectos académicos**
 
@@ -78,7 +77,6 @@ Git · GitHub · GitLab · Electron · AWS (básico) · Metodologías ágiles ·
 | **Stockio** | Sistema de gestión comercial para comercios y PyMEs. Funciona 100% offline, con terminal de ventas (POS), inventario, cajas, cuentas de proveedores, reportes en PDF y licenciamiento propio con validación de HWID (HMAC-SHA256). | C# .NET Core · Entity Framework · SQLite · Electron · React · Vite · Tailwind |
 | **Gestión Hospital** | Sistema web full-stack (proyecto académico colaborativo) para gestionar raciones, menús y pedidos de alimentación hospitalaria. API REST documentada, JWT con rotación de refresh token, Google OAuth 2.0, RBAC y SPA modular. | Python · Flask · SQLAlchemy · PostgreSQL · Vue 3 · Pinia · Tailwind · Axios |
 
-👉 Más detalles y capturas en mi [portfolio](https://portfolio-v2-one-sigma.vercel.app/).
 
 ---
 
