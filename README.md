@@ -17,7 +17,7 @@
 </p>
 
 <p align="center">
-  <a href="https://portfolio-portfolio-eta-blush.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-ver%20sitio-58a6ff?style=flat-square&logo=vercel&logoColor=white" /></a>
+  <a href="https://portfolio-v2-one-sigma.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-ver%20sitio-58a6ff?style=flat-square&logo=vercel&logoColor=white" /></a>
   <a href="https://www.linkedin.com/in/juan-pablo-acosta-4aa531259"><img src="https://img.shields.io/badge/LinkedIn-conectemos-0a66c2?style=flat-square&logo=linkedin&logoColor=white" /></a>
   <a href="mailto:juampyacosta5@gmail.com"><img src="https://img.shields.io/badge/Email-juampyacosta5@gmail.com-ea4335?style=flat-square&logo=gmail&logoColor=white" /></a>
 </p>
@@ -69,7 +69,7 @@ Git · GitHub · GitLab · Electron · AWS (básico) · Metodologías ágiles ·
 | **Stockio** | Sistema de gestión comercial para comercios y PyMEs. Funciona 100% offline, con terminal de ventas (POS), inventario, cajas, cuentas de proveedores, reportes en PDF y licenciamiento propio con validación de HWID (HMAC-SHA256). | C# .NET Core · Entity Framework · SQLite · Electron · React · Vite · Tailwind |
 | **Gestión Hospital** | Sistema web full-stack (proyecto académico colaborativo) para gestionar raciones, menús y pedidos de alimentación hospitalaria. API REST documentada, JWT con rotación de refresh token, Google OAuth 2.0, RBAC y SPA modular. | Python · Flask · SQLAlchemy · PostgreSQL · Vue 3 · Pinia · Tailwind · Axios |
 
-👉 Más detalles y capturas en mi [portfolio](https://portfolio-portfolio-eta-blush.vercel.app/).
+👉 Más detalles y capturas en mi [portfolio](https://portfolio-v2-one-sigma.vercel.app/).
 
 ---
 
