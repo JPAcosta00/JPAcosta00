@@ -64,16 +64,14 @@ Git · GitHub · GitLab · Electron · AWS (básico) · Metodologías ágiles ·
 
 ## 📂 Proyectos destacados
 
-<!-- Cambiá el valor de repo= (y el enlace) por el nombre real de cada repositorio; tiene que ser público -->
-
 **🚀 Proyectos propios**
 
-[![Stockio](https://denvercoder1-github-readme-stats.vercel.app/api/pin/?username=JPAcosta00&repo=Stockio&bg_color=0e1320&title_color=7cc4ff&text_color=d8e0f0&icon_color=c4a7ff&border_color=26304a)](https://github.com/JPAcosta00/Stockio)
-[![Portfolio](https://denvercoder1-github-readme-stats.vercel.app/api/pin/?username=JPAcosta00&repo=Portfolio&bg_color=0e1320&title_color=7cc4ff&text_color=d8e0f0&icon_color=c4a7ff&border_color=26304a)](https://github.com/JPAcosta00/Portfolio)
+<a href="https://portfolio-v2-one-sigma.vercel.app/"><img src="cards/stockio.svg" width="400" alt="Stockio"></a>
+<a href="https://portfolio-v2-one-sigma.vercel.app/"><img src="cards/portfolio.svg" width="400" alt="Portfolio"></a>
 
 **🎓 Proyectos académicos**
 
-[![Gestión Hospital](https://denvercoder1-github-readme-stats.vercel.app/api/pin/?username=JPAcosta00&repo=Gestion-Hospital&bg_color=0e1320&title_color=7cc4ff&text_color=d8e0f0&icon_color=c4a7ff&border_color=26304a)](https://github.com/JPAcosta00/Gestion-Hospital)
+<a href="https://portfolio-v2-one-sigma.vercel.app/"><img src="cards/gestion-hospital.svg" width="400" alt="Gestión Hospital"></a>
 
 | Proyecto | Descripción | Tecnologías |
 |----------|-------------|-------------|
