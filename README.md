@@ -82,7 +82,7 @@ Git · GitHub · GitLab · Electron · AWS (básico) · Metodologías ágiles ·
 
 ## 📈 Actualmente aprendiendo
 
-- Desarrollo de APIs REST en .NET
+- Desarrollo de APIs REST en Python
 - Mejores prácticas de backend
 - Optimización de bases de datos
 
